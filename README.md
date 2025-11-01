@@ -1,1 +1,15 @@
 # SMART-for-Ansys-Fluent
+
+Self-learning Mesh Adaptation via Reinforcement Training (SMART) is a reinforcement learning (RL) based framework for adaptive mesh refinement (AMR) in computational fluid dynamics (CFD) simulations. It autonomously learns a mesh refinement strategy that balances simulation accuracy, numerical stability, and computational efficiency. SMART is especially designed for a CFD-DEM framework using Ansys Fluent coupled with EDEM and to generalize across different reactor scales and operating conditions.
+
+SMART 是一个基于强化学习（RL）的自适应网格加密（AMR）框架，用于计算流体力学（CFD）仿真设计。它能够自主学习网格加密策略，在保证仿真精度和数值稳定性的同时优化计算效率。SMART 专为采用Ansys Fluent与EDEM耦合的CFD-DEM框架设计，并可在不同反应器尺度和操作条件下实现泛化能力。
+
+# 功能特点 | Key Features
+
+Reinforcement Learning Agent：智能体自主学习 AMR 策略，无需人工阈值
+
+Adaptive Mesh Refinement (AMR)：动态优化网格分布，提高精度与效率
+
+CFD Solver Integration：与 Fluent 求解器实时耦合
+
+Statistical Robustness：基于统计流场特征进行决策，减少瞬时扰动影响
