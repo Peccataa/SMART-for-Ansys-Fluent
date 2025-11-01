@@ -1,8 +1,8 @@
 # SMART-for-Ansys-Fluent
 
-Self-learning Mesh Adaptation via Reinforcement Training (SMART) is a reinforcement learning (RL) based framework for adaptive mesh refinement (AMR) in computational fluid dynamics (CFD) simulations building upon the [pyfluent](https://github.com/ansys/pyfluent) and [pytorch](https://github.com/pytorch/pytorch). It autonomously learns a mesh refinement strategy that balances simulation accuracy, numerical stability, and computational efficiency. SMART is especially designed for a CFD-DEM framework using Ansys Fluent coupled with EDEM and to generalize across different reactor scales and operating conditions.
+Self-learning Mesh Adaptation by Reinforcement Training (SMART) is a reinforcement learning (RL) based framework for adaptive mesh refinement (AMR) in computational fluid dynamics (CFD) simulations building upon the [pyfluent](https://github.com/ansys/pyfluent) and [pytorch](https://github.com/pytorch/pytorch). It autonomously learns a mesh refinement strategy that balances simulation accuracy, numerical stability, and computational efficiency. SMART is especially designed for a CFD-DEM framework using Ansys Fluent coupled with EDEM and to generalize across different scales and operating conditions.
 
-SMART 是一个基于[pyfluent](https://github.com/ansys/pyfluent)和[pytorch](https://github.com/pytorch/pytorch)构建的强化学习（RL）自适应网格（AMR）框架，用于计算流体力学（CFD）仿真设计。它能够自主学习网格加密策略，在保证仿真精度和数值稳定性的同时优化计算效率。SMART 专为采用Ansys Fluent与EDEM耦合的CFD-DEM框架设计，并可在不同反应器尺度和操作条件下实现泛化能力。
+SMART 是一个基于[pyfluent](https://github.com/ansys/pyfluent)和[pytorch](https://github.com/pytorch/pytorch)构建的强化学习（RL）自适应网格（AMR）框架，用于计算流体力学（CFD）仿真设计。它能够自主学习网格加密策略，在保证仿真精度和数值稳定性的同时优化计算效率。SMART 专为采用Ansys Fluent与EDEM耦合的CFD-DEM框架设计，并可在不同尺度和操作条件下实现泛化能力。
 
 # Key Features | 功能特点
 
