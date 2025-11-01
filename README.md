@@ -17,6 +17,9 @@ Statistical Robustness：基于统计流场特征进行决策，减少瞬时扰�
 # 文件说明
 
 model.bin - A pretrained model specifically trained for the dense-phase region of supercritical water fluidized bed reactors (SCWFBR). It can be directly used for evaluation or fine-tuning.
+
 model.bin - 一个预训练模型案例，专门为超临界水流化床（SCWFBR）的密相区数值计算训练
+
 runthis.py - The main source code. Supports two modes: train for training a new RL agent, and eval for evaluating a pretrained model. Parameters can be customized within the script.
+
 runthis.py - 源代码主文件，支持 train（训练智能体）和 eval（评估预训练模型）两种模式，参数可在脚本内自定义。
