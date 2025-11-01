@@ -4,7 +4,7 @@ Self-learning Mesh Adaptation via Reinforcement Training (SMART) is a reinforcem
 
 SMART 是一个基于[pyfluent](https://github.com/ansys/pyfluent)和[pytorch](https://github.com/pytorch/pytorch)构建的强化学习（RL）自适应网格（AMR）框架，用于计算流体力学（CFD）仿真设计。它能够自主学习网格加密策略，在保证仿真精度和数值稳定性的同时优化计算效率。SMART 专为采用Ansys Fluent与EDEM耦合的CFD-DEM框架设计，并可在不同反应器尺度和操作条件下实现泛化能力。
 
-# 功能特点 | Key Features
+# Key Features | 功能特点
 
 Reinforcement Learning Agent：智能体自主学习 AMR 策略，无需人工阈值
 
@@ -14,7 +14,7 @@ CFD Solver Integration：与 Fluent 求解器实时耦合
 
 Statistical Robustness：基于统计流场特征进行决策，减少瞬时扰动影响
 
-# 文件说明
+# File Description | 文件说明
 
 model.bin - A pretrained model specifically trained for the dense-phase region of supercritical water fluidized bed reactors (SCWFBR). It can be directly used for evaluation or fine-tuning.
 
