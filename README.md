@@ -23,3 +23,12 @@ model.bin - 一个预训练模型案例，专门为超临界水流化床（SCWFB
 runthis.py - The main source code. Supports two modes: train for training a new RL agent, and eval for evaluating a pretrained model. Parameters can be customized within the script.
 
 runthis.py - 源代码主文件，支持 train（训练智能体）和 eval（评估预训练模型）两种模式，参数可在脚本内自定义。
+
+
+This repository contains the source code and pre-trained models used in the following study.
+
+本仓库提供了以下研究所使用的源代码及预训练模型。
+
+Su, H., Zhang, J., Jin, H., & Guo, L. (2027). Deep reinforcement learning-driven mesh adaptation for supercritical water fluidized bed simulations. *Chemical Engineering Science*, 338, 125053.
+
+https://doi.org/10.1016/j.ces.2026.125053
